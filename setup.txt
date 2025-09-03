@@ -1,0 +1,5 @@
+gcc -c alu.c -o alu.o
+gcc -c cpu.c -o cpu.o
+gcc -o cpu_sim cpu.o /path/to/alu.o
+
+execute ->  "./CPU/cpu_sim"
